@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Julia Espinoza portfolio</title>
-<meta name="claude:search" content="Bilingual English and Spanish portfolio website for a Salesforce administrator who builds Agentforce, AI and Terraform projects. Visitors filter project cards, read Terraform code, and try three working demos: a service agent, a lead scorer and a case triage tool. Cobalt and blush editorial design with a large serif headline.">
+<meta name="claude:search" content="Bilingual English and Spanish portfolio website for a Salesforce administrator who builds Agentforce, AI and Terraform projects. Visitors filter project cards, read Terraform code, and try three working demos: a service agent, a lead scorer and a case triage tool. Cobalt and blush editorial design with a large serif headline and a portrait.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0d0f24);--ink:light-dark(#11132b,#f1f0fb);--soft:light-dark(#4c4f6b,#b9bad3);--line:light-dark(#c9cadb,#383b5e);--blue:light-dark(#1a3be0,#1a35c4);--link:light-dark(#1a3be0,#a9b7ff);--blush:light-dark(#ffdbe5,#3a2036);--coral:#ff6b57;--card:light-dark(#fff,#171a35)}
@@ -111,11 +111,15 @@ header button{min-height:44px;min-width:48px;border-radius:99px;border:1.5px sol
 
 <style>
 #about{background:var(--blue);color:#fff}#about .lead{color:#e9ecff}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+#about .me{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px clamp(36px,6vw,84px);align-items:center}
+#about figure{margin:0 0 0 22px;position:relative}#about figure::before{content:"";position:absolute;left:-22px;top:22px;width:100%;aspect-ratio:1120/1232;background:#ffdbe5}
+#about img{position:relative;display:block;width:100%;height:auto}#about figcaption{position:relative;margin-top:36px;display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline}#about figcaption b{font:400 25px/1.1 "DM Serif Display",Georgia,serif}#about figcaption span{color:#e9ecff;font-size:15px}
+@media(max-width:700px){#about .me{grid-template-columns:minmax(0,1fr)}#about figure{margin-left:14px}#about figure::before{left:-14px;top:14px}#about figcaption{margin-top:26px}}
 #about ul{margin:0;padding:0;list-style:none}#about li{padding:14px 0;border-bottom:1px solid #ffffff55;font-size:18px}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px;margin-top:36px;padding:0;list-style:none}.steps li{border-top:3px solid var(--coral);padding-top:16px}.steps p{color:var(--soft);margin-top:8px}
 </style>
-<section class="band" id="about"><div class="two"><div><h2 data-es="Conozco el trabajo diario detrás del CRM">I know the daily work behind a CRM</h2><p class="lead" data-es="Llevo más de siete años como administradora de Salesforce y analista de negocio. Traduzco lo que necesita cada equipo en algo que los desarrolladores pueden construir y los usuarios quieren usar.">I’ve spent more than seven years as a Salesforce administrator and business analyst. I turn what each team needs into something developers can build and users will adopt.</p></div>
-<ul><li data-es="Integración de aplicaciones de terceros">Third-party app integrations</li><li data-es="Altas y bajas de usuarios">User onboarding and offboarding</li><li data-es="Trabajo con las áreas de negocio">Stakeholder work across the business</li><li data-es="Clasificación de incidencias">Issue triage</li><li data-es="Lanzamientos y pruebas de defectos">Releases and defect testing</li></ul></div></section>
+<section class="band" id="about"><div class="me"><figure><img src="julia-espinoza.jpg" width="1120" height="1232" alt="Julia Espinoza smiling outdoors in a coral blazer"><figcaption><b>Julia Espinoza</b><span data-es="Administradora de Salesforce">Salesforce Administrator</span></figcaption></figure><div><h2 data-es="Conozco el trabajo diario detrás del CRM">I know the daily work behind a CRM</h2><p class="lead" data-es="Llevo más de siete años como administradora de Salesforce y analista de negocio. Traduzco lo que necesita cada equipo en algo que los desarrolladores pueden construir y los usuarios quieren usar.">I’ve spent more than seven years as a Salesforce administrator and business analyst. I turn what each team needs into something developers can build and users will adopt.</p>
+<ul style="margin-top:22px"><li data-es="Integración de aplicaciones de terceros">Third-party app integrations</li><li data-es="Altas y bajas de usuarios">User onboarding and offboarding</li><li data-es="Trabajo con las áreas de negocio">Stakeholder work across the business</li><li data-es="Clasificación de incidencias">Issue triage</li><li data-es="Lanzamientos y pruebas de defectos">Releases and defect testing</li></ul></div></div></section>
 <section class="band"><h2 data-es="Cómo avanza un proyecto">How a project moves</h2><ol class="steps" id="steps"></ol></section>
 
 <style>
